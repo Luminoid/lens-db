@@ -123,7 +123,7 @@
       brand: { '@type': 'Brand', name: lens.brand },
       category: 'Camera Lens',
       url: canonicalUrl,
-      image: `${page.url.origin}/og.png`,
+      image: `${page.url.origin}/icons/og.png`,
       description,
       ...(props.length ? { additionalProperty: props } : {}),
     };

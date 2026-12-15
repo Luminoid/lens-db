@@ -1,25 +1,29 @@
-# dependencies
+# Node and Cloudflare
 node_modules/
+.wrangler/
 
-# SvelteKit / Vite build output
+# SvelteKit and Vite
 .svelte-kit/
 .vite/
-/build/
+build/
 /dist/
 /.vercel/
 /.output/
 
-# env / secrets
+# Environment and local files
 .env
 .env.*
 !.env.example
+.local/
+.claude/
 
-# data verification scratch (regenerated per workflow run; see scripts/oneshot/)
-data/_audit/
-
-# OS / editor
+# OS, editors and logs
 .DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
 *.log
 
-# Claude Code local project guide (kept local, not part of the public repo)
-.claude/
+# Data verification scratch (regenerated per workflow run, see scripts/oneshot/)
+data/_audit/

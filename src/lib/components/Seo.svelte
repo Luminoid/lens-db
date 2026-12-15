@@ -26,7 +26,7 @@
   const enUrl = $derived(`${page.url.origin}${path}`);
   const zhUrl = $derived(`${page.url.origin}/zh${path}`);
   const canonicalUrl = $derived(locale === 'en' ? enUrl : zhUrl);
-  const ogImage = $derived(`${page.url.origin}/og.png`);
+  const ogImage = $derived(`${page.url.origin}/icons/og.png`);
 </script>
 
 <svelte:head>

@@ -9,7 +9,7 @@ and compare specs side by side. **744 lenses across 20 brands.**
 **Live**: [lens.luminoid.dev](https://lens.luminoid.dev) (EN) · [lens.luminoid.dev/zh/](https://lens.luminoid.dev/zh/) (中文)
 
 <p align="center">
-  <a href="https://lens.luminoid.dev"><img src="static/og.png" alt="LensDB: mirrorless camera lens comparison chart plotting focal length against aperture" width="720"></a>
+  <a href="https://lens.luminoid.dev"><img src=".github/social-preview.png" alt="LensDB: mirrorless camera lens comparison chart plotting focal length against aperture" width="720"></a>
 </p>
 
 Built with SvelteKit 5, Tailwind 4, and ECharts; fully prerendered with `adapter-static`.
@@ -78,9 +78,10 @@ src/
   routes/sitemap.xml/    # prerendered sitemap endpoint (all pages, both locales, hreflang)
 static/
   _headers        # Cloudflare security + cache headers (script/style CSP is a meta tag; see vite.config.ts)
+  _redirects      # Aliases for previous icon and Open Graph URLs
   robots.txt      # allow-all + Sitemap: pointer
-  favicon.svg     # + favicon-16.png / favicon-32.png / apple-touch-icon.png
-  og.png          # 1200x630 social preview card
+  icons/          # SVG and PNG favicons, apple-touch-icon.png and the 1200×630 Open Graph card (og.png)
+.github/social-preview.png  # GitHub repository preview
 ```
 
 ## Data model
