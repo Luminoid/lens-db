@@ -39,7 +39,7 @@ const en: Dict = {
     '{count} mirrorless lenses across {brands} brands. Pick any two specs for the axes, color by brand or category, and filter the set. A prime is a point; a zoom is a segment (it slopes when both axes vary across the range). Hover for specs, scroll or pinch to zoom, and click a lens to open its details. Turn on "Tap to compare" to pin lenses for side-by-side comparison instead.',
   'home.coverage': '{shown} of {count} lenses shown.',
   'home.coverageHidden': '{shown} of {count} lenses shown, {hidden} hidden (missing {x} or {y}).',
-  'home.priceNote': 'Prices approximate, as of {date}.',
+  'home.priceNote': 'Prices are approximate. Last full price check on {date}.',
 
   // Filter panel
   'filter.title': 'Filters',
@@ -223,7 +223,7 @@ const en: Dict = {
     'When a spec can\'t be confirmed against a reliable source, it\'s left blank rather than estimated. A blank therefore means the value wasn\'t confirmed, not that it is approximate.',
   'method.h.price': 'Prices',
   'method.price':
-    'Prices are approximate US figures and move over time. The chart shows each price as of the last price-check date, and both current street price and original MSRP are recorded where available.',
+    'Prices are approximate US figures and can change. The date below the chart marks the last full price check. New lenses and individual prices may be updated between checks. We record street prices and original MSRP where available.',
   'method.h.performance': 'Optical performance',
   'method.performance':
     'Optical-quality scores are deliberately omitted. DXOMark and similar scores are body-dependent and not comparable across mounts, so no sharpness or distortion ranking is presented here.',
@@ -268,7 +268,7 @@ const zh: Dict = {
     '{count} 支无反镜头，覆盖 {brands} 个品牌。任选两项规格作为坐标轴，按品牌或类别着色，并筛选镜头集合。定焦是一个点，变焦是一条线段（当两个坐标轴都随焦段变化时线段会倾斜）。悬停查看规格，滚动或双指缩放，点击镜头查看其详情；开启「点选对比」后，点击镜头则会将其固定以便并排对比。',
   'home.coverage': '已显示 {count} 支镜头中的 {shown} 支。',
   'home.coverageHidden': '已显示 {count} 支镜头中的 {shown} 支，{hidden} 支因缺少{x}或{y}数据未显示。',
-  'home.priceNote': '价格为约值，截至 {date}。',
+  'home.priceNote': '价格仅供参考，上次全面核价时间为 {date}。',
 
   // Filter panel
   'filter.title': '筛选',
@@ -450,7 +450,7 @@ const zh: Dict = {
     '凡是无法对照可靠来源确认的数值，一律留空而非估算。因此，空白代表该数值未经确认，而非近似值。',
   'method.h.price': '价格',
   'method.price':
-    '价格为约略的美元数值，且会随时间变动。图表按最近一次价格核对的日期显示价格；在可得的情况下同时记录当前市场价与原始建议零售价。',
+    '价格以美元计，随市场变化，仅供参考。图表下方的日期是上次全面核价的时间。两次核价之间，我们也会收录新品、更新个别镜头的价格。只要能查到，我们就会同时列出市场价和上市时的建议零售价。',
   'method.h.performance': '光学表现',
   'method.performance':
     '本站有意不提供光学素质评分。DXOMark 等评分依赖机身且无法跨卡口比较，因此不在此呈现任何锐度或畸变排名。',

@@ -4,7 +4,7 @@
 
 Interactive camera-lens comparison chart for modern mirrorless systems. Plot every lens on a
 configurable two-axis graph (focal length × aperture by default), filter by brand, mount, or format,
-and compare specs side by side. **721 lenses across 20 brands.**
+and compare specs side by side. **744 lenses across 20 brands.**
 
 **Live**: [lens.luminoid.dev](https://lens.luminoid.dev) (EN) · [lens.luminoid.dev/zh/](https://lens.luminoid.dev/zh/) (中文)
 
@@ -43,12 +43,12 @@ Built with SvelteKit 5, Tailwind 4, and ECharts; fully prerendered with `adapter
 
 | | |
 |---|---|
-| Lenses | 721 |
-| Brands (20) | Sony 82 · Panasonic 66 · Canon 55 · Leica 52 · Fujifilm 48 · Sigma 48 · Nikon 47 · Voigtländer 40 · Samyang 36 · Laowa 35 · Viltrox 33 · Olympus 29 · 7Artisans 26 · Tamron 26 · TTArtisan 24 · Meike 18 · Yongnuo 17 · Zeiss 16 · OM System 12 · Tokina 11 |
-| Formats | Full Frame 430 · APS-C 191 · MFT 100 |
-| Types | Prime 479 · Zoom 242 (118 variable-aperture, 124 constant) |
-| Focus | 572 autofocus · 149 manual-focus |
-| Coverage | focal / aperture / weight / year 100% · elements / groups / MSRP / min-focus 99% · blades / length 97% · diameter / price 95% · filter-thread / weather-sealing 94% · max-magnification 86% (sparsest) |
+| Lenses | 744 |
+| Brands (20) | Sony 84 · Panasonic 67 · Canon 55 · Leica 53 · Sigma 50 · Fujifilm 49 · Nikon 48 · Voigtländer 42 · Laowa 37 · Samyang 36 · Viltrox 35 · Olympus 29 · 7Artisans 27 · Tamron 27 · TTArtisan 27 · Meike 20 · Yongnuo 18 · Zeiss 16 · OM System 13 · Tokina 11 |
+| Formats | Full Frame 445 · APS-C 198 · MFT 101 |
+| Types | Prime 497 · Zoom 247 (120 variable-aperture, 127 constant) |
+| Focus | 590 autofocus · 154 manual-focus |
+| Coverage (rounded) | focal / max aperture / weight / year / min-focus 100% · min aperture / elements / groups / MSRP 99% · blades / length 97% · diameter / price 96% · filter-thread 94% · weather-sealing 93% · max-magnification 86% (sparsest) |
 
 Specs are machine-assembled, then web-verified per brand against manufacturer pages, B&H, and
 DPReview. Nulls mean "not reliably sourced," never a guess.

@@ -30,15 +30,18 @@ const coverage = {};
 for (const k of [...NUMERIC_AXES, "stabilization", "weatherSealed", "autofocus"])
   coverage[k] = Math.round((lenses.filter((l) => l[k] !== undefined && l[k] !== null).length / n) * 100);
 
+// Use the editor's local calendar day, as in the dated source notes.
+const now = new Date();
+const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map((n) => String(n).padStart(2, "0")).join("-");
 // Preserve the prior lastPriceCheck unless this run is explicitly a price refresh.
-let lastPriceCheck = new Date().toISOString().slice(0, 10);
+let lastPriceCheck = today;
 try {
   const prev = JSON.parse(readFileSync(join(root, "data/meta.json"), "utf8"));
   if (prev.lastPriceCheck && !process.argv.includes("--price-check")) lastPriceCheck = prev.lastPriceCheck;
 } catch { /* first run */ }
 
 const meta = {
-  generatedAt: new Date().toISOString().slice(0, 10),
+  generatedAt: today,
   lastPriceCheck,
   count: n,
   scope: "Mirrorless, current + recent (~2014 onward), plus iconic rangefinder and classic primes adaptable to mirrorless. First- and third-party. Full Frame, APS-C, MFT.",

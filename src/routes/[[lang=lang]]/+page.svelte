@@ -221,7 +221,7 @@
     ]).replace(/</g, '\\u003c'),
   );
 
-  // Accessible table: keep the full 721-row list out of the prerendered HTML and the hydration
+  // Accessible table: keep the full list out of the prerendered HTML and the hydration
   // pass (it was 92% of the page's bytes). The first TABLE_PREVIEW rows are always rendered for
   // crawlers and no-JS readers; opening the <details> (ontoggle needs JS) renders the rest.
   const TABLE_PREVIEW = 50;

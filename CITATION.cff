@@ -4,7 +4,7 @@ type: dataset
 title: "LensDB: a curated specification database of mirrorless camera lenses"
 abstract: >-
   Focal length, aperture, weight, size, filter thread, mount, format, focus and stabilization
-  specs, production status, and last known price for 721 lenses across 20 brands, compiled from
+  specs, production status, and last known price for 744 lenses across 20 brands, compiled from
   public manufacturer pages with per-segment provenance, and an interactive comparison chart
   built on it.
 authors:
